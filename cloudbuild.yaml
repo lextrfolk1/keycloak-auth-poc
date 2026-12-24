@@ -1,0 +1,12 @@
+substitutions:
+  _IMAGE_URI: "us-central1-docker.pkg.dev/YOUR_PROJECT/YOUR_REPO/keycloak-auth-poc:latest"
+
+steps:
+  - name: "gcr.io/cloud-builders/docker"
+    args: ["build", "-t", "${_IMAGE_URI}", "-f", "Dockerfile", "."]
+
+  - name: "gcr.io/cloud-builders/docker"
+    args: ["push", "${_IMAGE_URI}"]
+
+images:
+  - "${_IMAGE_URI}"

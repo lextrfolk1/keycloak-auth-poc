@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Set Your Password - MyApp</title>
+    <title>Set Your Password - Auth POC</title>
     <link rel="stylesheet" href="${url.resourcesPath}/css/style.css">
 </head>
 <body>
     <div class="login-container">
         <div class="login-card">
-            <img src="${url.resourcesPath}/img/logo.png" alt="MyApp Logo" class="login-logo">
+            <div class="poc-brand">Auth POC</div>
 
             <h2>Set Your Password</h2>
             <p>Please create a new password to secure your account.</p>
@@ -35,7 +35,7 @@
                 <button type="submit" class="btn-login">Save Password</button>
             </form>
 
-            <p class="footer-text">© 2025 MyApp. All rights reserved.</p>
+            <p class="footer-text">Keycloak Auth POC</p>
         </div>
     </div>
 

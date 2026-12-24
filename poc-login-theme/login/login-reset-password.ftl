@@ -2,14 +2,14 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Reset Password - MyApp</title>
+    <title>Reset Password - Auth POC</title>
     <link rel="stylesheet" href="${url.resourcesPath}/css/style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
     <div class="login-container">
         <div class="login-card">
-            <img src="${url.resourcesPath}/img/logo.png" alt="MyApp Logo" class="login-logo">
+            <div class="poc-brand">Auth POC</div>
 
             <h2>Forgot Password?</h2>
             <p>Enter your username or email to receive a reset link.</p>
@@ -34,7 +34,7 @@
                 <a href="${url.loginUrl}" class="link">← Back to Sign In</a>
             </p>
 
-            <p class="footer-text">© 2025 MyApp. All rights reserved.</p>
+            <p class="footer-text">Keycloak Auth POC</p>
         </div>
     </div>
 

@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: keycloak-auth-poc
+  labels:
+    app: keycloak-auth-poc
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: keycloak-auth-poc
+  template:
+    metadata:
+      labels:
+        app: keycloak-auth-poc
+    spec:
+      containers:
+        - name: keycloak-auth-poc
+          image: us-central1-docker.pkg.dev/YOUR_PROJECT/YOUR_REPO/keycloak-auth-poc:latest
+          ports:
+            - containerPort: 80

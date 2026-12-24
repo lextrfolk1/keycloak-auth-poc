@@ -1,26 +1,26 @@
 import React, { useState } from "react";
-import { useAuth } from "./AuthContext";
+import { useSession } from "./sessionContext";
 
 function App() {
-  const { profile, login, logout, loading } = useAuth();
+  const { profile, login, logout, loading } = useSession();
   const [username, setUsername] = useState("");
 
-  if (loading) return <div>Loading authentication...</div>;
+  if (loading) return <div>Loading session...</div>;
 
   if (!profile) {
     return login ? (
       <div style={{ padding: 20 }}>
-        <h3>Local Login</h3>
+        <h3>Keycloak Auth POC</h3>
         <input
           type="text"
           placeholder="Enter username"
           value={username}
           onChange={(e) => setUsername(e.target.value)}
         />
-        <button onClick={() => login(username)}>Login</button>
+        <button onClick={() => login(username)}>Sign In</button>
       </div>
     ) : (
-      <div>Loading user...</div>
+      <div>Loading user profile...</div>
     );
   }
 
@@ -30,7 +30,7 @@ function App() {
         Welcome, {profile.firstName} {profile.lastName}
       </h2>
       <p>Email: {profile.email}</p>
-      <button onClick={logout}>Logout</button>
+      <button onClick={logout}>Sign Out</button>
     </div>
   );
 }
